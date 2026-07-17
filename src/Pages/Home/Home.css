@@ -1,0 +1,7 @@
+h1 {
+    text-align: center;
+}
+
+.reveal {
+  opacity: 0; /* hidden until animated */
+}

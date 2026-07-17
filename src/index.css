@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    /* hsl (fallback color) */
+    --bg-dark: hsl(222 100% 4%);
+    --bg: hsl(206 100% 4%);
+    --bg-light: hsl(199 100% 5%);
+    --text: hsl(195 100% 89%);
+    --text-muted: hsl(195 66% 63%);
+    --highlight: hsl(194 100% 16%);
+    --border: hsl(196 100% 13%);
+    --border-muted: hsl(201 100% 11%);
+    --primary: hsl(190 100% 30%);
+    --secondary: hsl(18 100% 65%);
+    --danger: hsl(7 100% 66%);
+    --warning: hsl(53 100% 21%);
+    --success: hsl(162 100% 22%);
+    --info: hsl(217 100% 70%);
+    /* oklch */
+    --bg-dark: oklch(0.1 0.1 222);
+    --bg: oklch(0.15 0.1 222);
+    --bg-light: oklch(0.2 0.1 222);
+    --text: oklch(0.96 0.1 222);
+    --text-muted: oklch(0.76 0.1 222);
+    --highlight: oklch(0.5 0.2 222);
+    --border: oklch(0.4 0.2 222);
+    --border-muted: oklch(0.3 0.2 222);
+    --primary: oklch(0.76 0.2 222);
+    --secondary: oklch(0.76 0.2 42);
+    --danger: oklch(0.7 0.2 30);
+    --warning: oklch(0.7 0.2 100);
+    --success: oklch(0.7 0.2 160);
+    --info: oklch(0.7 0.2 260);
+
+    --gradient: linear-gradient(0deg, var(--bg), 95%, var(--bg-light));
+    --gradient-hover: linear-gradient(0deg, var(--bg), var(--bg-light));
+
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 2rem;
+
+    --font-size-base: 1rem;
+    --font-size-lg: 1.5rem;
+
+    --radius: 6px;
+}
+
+body.light {
+    /* hsl (fallback color) */
+    --bg-dark: hsl(195 100% 84%);
+    --bg: hsl(195 100% 89%);
+    --bg-light: hsl(195 100% 94%);
+    --text: hsl(225 100% 10%);
+    --text-muted: hsl(196 100% 13%);
+    --highlight: hsl(190 100% 54%);
+    --border: hsl(192 100% 21%);
+    --border-muted: hsl(191 100% 26%);
+    --primary: hsl(196 100% 13%);
+    --secondary: hsl(4 100% 21%);
+    --danger: hsl(4 99% 37%);
+    --warning: hsl(50 100% 12%);
+    --success: hsl(159 100% 9%);
+    --info: hsl(215 95% 42%);
+    /* oklch */
+    --bg-dark: oklch(0.92 0.1 222);
+    --bg: oklch(0.96 0.1 222);
+    --bg-light: oklch(1 0.1 222);
+    --text: oklch(0.15 0.2 222);
+    --text-muted: oklch(0.4 0.2 222);
+    --highlight: oklch(1 0.2 222);
+    --border: oklch(0.6 0.2 222);
+    --border-muted: oklch(0.7 0.2 222);
+    --primary: oklch(0.4 0.2 222);
+    --secondary: oklch(0.4 0.2 42);
+    --danger: oklch(0.5 0.2 30);
+    --warning: oklch(0.5 0.2 100);
+    --success: oklch(0.5 0.2 160);
+    --info: oklch(0.5 0.2 260);
+
+    --gradient: linear-gradient(0deg, var(--bg), 95%, var(--bg-light));
+    --gradient-hover: linear-gradient(0deg, var(--bg), var(--bg-light));
+
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-muted);
+    padding: 0;
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+button {
+    background-color: var(--bg-light);
+    padding: 0.5rem 1rem 0.7rem 1rem;
+    color: var(--text);
+    font-weight: 700;
+    border-radius: 0.5rem;
+    margin-top: 1.5rem;
+    border: none;
+}
+
+h1 {
+    color: var(--text)
+}

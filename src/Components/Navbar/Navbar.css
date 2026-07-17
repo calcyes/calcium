@@ -1,0 +1,55 @@
+/* Navbar styling */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--bg);
+    height: 60px;
+    padding: 0 15px;
+}
+
+.navbar .left-side {
+    display: flex;
+    align-items: stretch;
+    height: 100%;
+}
+
+.links {
+    display: flex;
+    align-items: stretch;
+    list-style-type: none;
+    margin: 0;
+    height: 100%;
+}
+
+.links a {
+    display: flex;
+    align-items: center;
+    padding: 0px 15px;
+    height: 100%;
+    text-decoration: none;
+    color: var(--text)
+}
+
+.links a:hover {
+    background-color: var(--bg-light);
+}
+
+
+/* Brand styling */
+.brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.brand a {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    font-size: var(--font-size-lg);
+    font-weight: bold;
+    text-decoration: none;
+    color: var(--text);
+}
