@@ -34,6 +34,9 @@
     --success: oklch(0.7 0.2 160);
     --info: oklch(0.7 0.2 260);
 
+    --border-card: solid 1px var(--border);
+    --shadow: 0px 2px 2px hsla(0, 0%, 0%, 0.07), 0px 4px 4px hsla(0, 0%, 0%, 0.15);
+
     --gradient: linear-gradient(0deg, var(--bg), 95%, var(--bg-light));
     --gradient-hover: linear-gradient(0deg, var(--bg), var(--bg-light));
 
@@ -79,6 +82,8 @@ body.light {
     --success: oklch(0.5 0.2 160);
     --info: oklch(0.5 0.2 260);
 
+    --border-card: solid 1px var(--bg);
+
     --gradient: linear-gradient(0deg, var(--bg), 95%, var(--bg-light));
     --gradient-hover: linear-gradient(0deg, var(--bg), var(--bg-light));
 
@@ -92,16 +97,29 @@ body {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
 }
 
+hr {
+    color: var(--bg-light);
+    background: var(--bg-light);
+    border-color: var(--bg-light);
+}
+
 button {
     background-color: var(--bg-light);
     padding: 0.5rem 1rem 0.7rem 1rem;
     color: var(--text);
     font-weight: 700;
     border-radius: 0.5rem;
-    margin-top: 1.5rem;
-    border: none;
+    border: 1px solid var(--border);
+    cursor: pointer;
+    transition: 0.1s;
 }
 
-h1 {
+button:hover {
+    scale: 1.1;
+    background-color: var(--primary);
+    color: var(--bg);
+}
+
+h1, h2, h3, h4 {
     color: var(--text)
 }
